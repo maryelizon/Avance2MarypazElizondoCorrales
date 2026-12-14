@@ -1,4 +1,5 @@
-
+//Ventana para crear rutinas personalizadas eligiendo
+//ejercicios y guardar o exportar la rutina para consultarla después.
 package GUI;
 
 
@@ -304,14 +305,21 @@ public class CrearRutina extends javax.swing.JFrame {
     }//GEN-LAST:event_jTextField2ActionPerformed
 
     private void jTextField3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextField3ActionPerformed
-        String respuesta = jTextField3.getText().trim();
-    
+    String respuesta = jTextField3.getText().trim();
+    String nombreRutina = jTextField1.getText().trim();
+    String resumen = jTextArea2.getText().trim();
+
     if (respuesta.equalsIgnoreCase("Si") || respuesta.equalsIgnoreCase("Sí")) {
-        //Muestra el mensaje de éxito en el tercer cuadro
-        jTextArea3.setText("¡Se ha generado correctamente el archivo de su rutina!");
+        boolean guardada = avance.pkg2marypazelizondocorrales.ClienteGym.guardarRutina(nombreRutina, resumen);
+        if (guardada) {
+            jTextArea3.setText("¡Rutina guardada en la base de datos y exportada correctamente!");
+        } else {
+            jTextArea3.setText("No se pudo guardar en la base de datos. Verifique ServidorGym y Derby.");
+        }
     } else {
         jTextArea3.setText("Operación cancelada. No se exportó la rutina.");
     }
+
 
     }//GEN-LAST:event_jTextField3ActionPerformed
 

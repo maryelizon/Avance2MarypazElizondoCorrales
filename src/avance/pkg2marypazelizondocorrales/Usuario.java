@@ -1,12 +1,8 @@
 
 package avance.pkg2marypazelizondocorrales;
-//Almacena las credenciales de acceso de las personas en el
-//sistema. Implementa Serializable para poder guardar y leer los datos de los 
-//usuarios en archivos binarios (.dat).
-import java.io.Serializable; 
 
-public class Usuario implements Serializable { 
-    
+public class Usuario {
+
     private String usuario;
     private String contrasena;
 

@@ -6,6 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Rutina {
+
     private String nombreRutina;
     private List<Ejercicio> ejercicios;
 

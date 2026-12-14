@@ -4,6 +4,7 @@
 package avance.pkg2marypazelizondocorrales;
 
 public class Ejercicio {
+
     protected String nombre;
     protected String tipo;
     protected String descripcion;
@@ -16,9 +17,19 @@ public class Ejercicio {
         this.instrucciones = instrucciones;
     }
 
-    public String getNombre() { return nombre; }
-    public String getTipo() { return tipo; }
-    public String getDescripcion() { return descripcion; }
-    public String getInstrucciones() { return instrucciones; }
+    public String getNombre() {
+        return nombre;
+    }
 
+    public String getTipo() {
+        return tipo;
+    }
+
+    public String getDescripcion() {
+        return descripcion;
+    }
+
+    public String getInstrucciones() {
+        return instrucciones;
+    }
 }
